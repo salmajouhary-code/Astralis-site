@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astralis — Beyond the Ordinary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: #080808;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    color: #a020f0;
+    font-size: 24px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, rgba(160,32,240,0.2), black);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    color: #a020f0;
+}
+
+.hero p {
+    opacity: 0.7;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: transparent;
+    border: 1px solid #a020f0;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a020f0;
+    box-shadow: 0 0 20px #a020f0;
+}
+
+.products {
+    padding: 60px;
+}
+
+.products h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 25px #a020f0;
+}
+
+.card img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #a020f0;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    opacity: 0.5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ASTRALIS</div>
+<nav>
+<a href="#">Home</a>
+<a href="#shop">Shop</a>
+<a href="#">Lookbook</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Beyond the Ordinary</h1>
+<p>Y2K Streetwear infused with cosmic energy</p>
+<button class="btn" onclick="goShop()">Shop Collection</button>
+</section>
+
+<section id="shop" class="products">
+<h2>SUPERNOVA COLLECTION</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Star Strike Tee</h3>
+<p class="price">$45</p>
+</div>
+
+<div class="card">
+<h3>Galaxy Longsleeve</h3>
+<p class="price">$65</p>
+</div>
+
+<div class="card">
+<h3>Nova Hoodie</h3>
+<p class="price">$95</p>
+</div>
+
+<div class="card">
+<h3>Velocity Jacket</h3>
+<p class="price">$140</p>
+</div>
+
+<div class="card">
+<h3>Star Denim</h3>
+<p class="price">$110</p>
+</div>
+
+<div class="card">
+<h3>Cosmic Cargo Pants</h3>
+<p class="price">$120</p>
+</div>
+
+<div class="card">
+<h3>Astralis Force 1</h3>
+<p class="price">$130</p>
+</div>
+
+<div class="card">
+<h3>Nova Runner</h3>
+<p class="price">$150</p>
+</div>
+
+<div class="card">
+<h3>Star Platform Boots</h3>
+<p class="price">$180</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Astralis — All Rights Reserved
+</footer>
+
+<script>
+function goShop(){
+    document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
